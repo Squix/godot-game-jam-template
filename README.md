@@ -1,4 +1,4 @@
-# An opiniated Godot 4.6.3 template for game jams
+# An opiniated Godot 4.7+ template for game jams
 
 The goal is to save a lot of time on _polish_ tasks that are necessary for a good looking entry and often done in the last hours.  
 That time would hopefully be used to further polish the core of the game.
