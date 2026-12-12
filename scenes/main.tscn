@@ -21,6 +21,7 @@ bus = &"BGM"
 script = ExtResource("2_0wfyh")
 
 [node name="UI" parent="." unique_id=979071823 instance=ExtResource("3_sugp2")]
+mouse_filter = 2
 
 [node name="DebugGameLostButton" type="Button" parent="." unique_id=61174283]
 offset_left = 226.0
